@@ -2,8 +2,8 @@
 Project praktikum Minggu 3 - Flexbox Mastery.
 
 ## 📸 Preview
-![App Screen](<img width="1080" height="1099" alt="ss p3" src="https://github.com/user-attachments/assets/56945349-49c7-443f-a9b1-ba21054f7c40" />
-)
+![App Screen]<<img width="1080" height="1099" alt="ss p3" src="https://github.com/user-attachments/assets/c8a3de13-f0a9-4e22-9a63-06456127a014" />
+>
 
 ## 🛠️ Features
 - Responsive Grid Layout
